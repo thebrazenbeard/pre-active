@@ -29,6 +29,8 @@ from .tools import ToolRegistry
 from .volition_bridge import VolitionBridge
 
 
+import utils.transport
+import utils.session
 def _open_store(path: str) -> Store:
     target = Path(path)
     target.parent.mkdir(parents=True, exist_ok=True)
